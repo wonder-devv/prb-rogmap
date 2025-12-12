@@ -1,0 +1,16 @@
+@font-face {
+  font-family: 'DicSans-Regular';
+  src: local('DicSans-Regular'), url('./fonts/DicSans-Regular.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'DicSans-Medium';
+  src: local('DicSans-Medium'), url('./fonts/DicSans-Medium.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'FuturaPT-Book';
+  src: local('FuturaPT-Book'), url('./fonts/FuturaPT-Book.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'FuturaPT-Light';
+  src: local('FuturaPT-Light'), url('./fonts/FuturaPT-Light.ttf') format('truetype');
+}

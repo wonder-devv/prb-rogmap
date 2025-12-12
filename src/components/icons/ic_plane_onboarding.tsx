@@ -1,0 +1,11 @@
+const Icon = `<svg width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg" style="display: block;">
+<path d="M16.4842 5.73314L0.936258 13.2816C0.617375 13.438 0.415295 13.7631 0.418533 14.118C0.421192 14.4735 0.629443 14.7941 0.950909 14.9436L7.62489 18.0372L12.0586 23.9071C12.272 24.1905 12.6306 24.3262 12.9787 24.2537C13.1918 24.2093 13.3763 24.0934 13.508 23.9302C13.5918 23.8264 13.6534 23.7047 13.6861 23.5704L17.7799 6.77877C17.864 6.43289 17.7414 6.06919 17.4637 5.84504C17.1859 5.62089 16.8045 5.5779 16.4842 5.73314ZM12.357 21.2507L10.4385 18.7107L11.6867 13.0039L6.37225 15.4294L3.48434 14.0907L15.529 8.24253L12.357 21.2507Z" fill="url(#ic_plane_onboarding_paint0_linear)"/>
+<defs>
+<linearGradient id="ic_plane_onboarding_paint0_linear" x1="20.492" y1="19.5186" x2="5.53308" y2="7.44712" gradientUnits="userSpaceOnUse">
+<stop stop-color="#1080BF"/>
+<stop offset="1" stop-color="#33D1F9"/>
+</linearGradient>
+</defs>
+</svg>`
+
+export default Icon

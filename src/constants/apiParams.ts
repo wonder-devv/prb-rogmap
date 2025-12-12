@@ -1,0 +1,6 @@
+export const NEW_APPLICANT_SMS_NAME = 'NewApplicantLoginSMS'
+export const NEW_APPLICANT_EMAIL_NAME = 'NewApplicantLoginEmail'
+export const NEW_APPLICANT_EMAIL_SUBJECT = 'Your Unique Login Code from VITAL Card!'
+export const GENERATE_MEMBER_PROC_NAME = 'GenerateMemberFromApplicant'
+export const APP_LINKS_PROC_NAME = 'GetAppLinks'
+export const CHECK_EMAIL_PHONE_EXISTS_PROC_NAME = 'CheckMemberEmailAndPhoneExist'
